@@ -1,0 +1,5 @@
+# Evidence is not committed (keep it out of a public repo)
+evidence/
+*.pcap
+*.img
+*.log
