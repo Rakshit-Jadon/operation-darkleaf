@@ -86,3 +86,5 @@ docs/Operation_DarkLeaf_Report.pdf
 docs/figures/                  evidence captures used in the report
 ```
 Run the scripts with Python 3 and bash only; no extra packages.
+
+#cybersecurity #DFIR #digitalforensics #incidentresponse #Wireshark #Autopsy #MITREATTACK #blueteam #threathunting #infosec #SOC #portfolio
